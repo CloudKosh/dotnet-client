@@ -8,7 +8,6 @@ using System.Threading.Tasks;
 
 namespace CloudKosh;
 
-
 public static class Sha256Helper
 {
     public static async Task<byte[]> ComputeSha256Async(
