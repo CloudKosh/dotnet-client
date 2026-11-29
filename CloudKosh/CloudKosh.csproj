@@ -3,6 +3,9 @@
   <PropertyGroup>
     <TargetFramework>netstandard2.0</TargetFramework>
 	  <LangVersion>Latest</LangVersion>
+	  <Title>REST Client for CloudKosh</Title>
+	  <Company>NeuroSpeech Technologies Pvt Ltd</Company>
+	  <PackageProjectUrl>https://cloudkosh.com</PackageProjectUrl>
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
@@ -15,7 +18,10 @@
 
 	<ItemGroup>
 		<PackageReference Include="NeuroSpeech.RetroCoreFit" Version="2.1.27" />
-
+		<PackageReference Include="Nerdbank.GitVersioning" Version="3.9.50">
+			<PrivateAssets>all</PrivateAssets>
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
+		</PackageReference>
 	</ItemGroup>
 
 </Project>
