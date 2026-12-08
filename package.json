@@ -1,0 +1,10 @@
+{
+    "name": "x",
+    "version": "1.0.0",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "push": "git add -A && git commit -m \"dep vb\" && npm version patch",
+        "local-test": "node --enable-source-maps ./test.js",
+        "postversion": "git push --follow-tags"
+    }
+}
