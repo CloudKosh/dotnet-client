@@ -1,6 +1,6 @@
 {
     "name": "x",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "scripts": {
         "test": "echo \"Error: no test specified\" && exit 1",
         "push": "git add -A && git commit -m \"dep vb\" && npm version patch",
